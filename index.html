@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas 2024 - Modern Holiday Experience</title>
+    <meta name="description" content="크리스마스의 마법을 경험하세요">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Righteous&family=Charm:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- 네비게이션 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">🎄 XMAS 2024</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#magic">Magic</a></li>
+                <li><a href="#gifts">Gifts</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 눈 내리는 효과 -->
+    <div class="snow-container" id="snowContainer"></div>
+
+    <!-- 메인 히어로 섹션 -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-ornaments">
+                <div class="ornament ornament-1">🎁</div>
+                <div class="ornament ornament-2">⭐</div>
+                <div class="ornament ornament-3">🔔</div>
+                <div class="ornament ornament-4">❄️</div>
+            </div>
+            
+            <h1 class="hero-title">
+                <span class="title-word" data-word="Merry">Merry</span>
+                <span class="title-word title-word-large" data-word="Christmas">Christmas</span>
+                <span class="title-word title-year" data-word="2024">2024</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                마법 같은 순간들이 기다리고 있습니다
+            </p>
+            
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="exploreBtn">
+                    <span>크리스마스 탐험하기</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <button class="btn btn-secondary" id="watchBtn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M6.5 5.5L14.5 10L6.5 14.5V5.5Z" fill="currentColor"/>
+                    </svg>
+                    <span>영상 보기</span>
+                </button>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <span>스크롤 다운</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- 소개 섹션 -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-header">
+                <span class="section-label">SEASON'S GREETINGS</span>
+                <h2 class="section-title">
+                    크리스마스의<br>
+                    <span class="highlight">특별한 마법</span>
+                </h2>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-number">01</div>
+                    <div class="card-icon">🎄</div>
+                    <h3>트리 장식</h3>
+                    <p>반짝이는 조명과 아름다운 오너먼트로 완벽한 크리스마스 트리를 만들어보세요</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="card-number">02</div>
+                    <div class="card-icon">🎁</div>
+                    <h3>선물 교환</h3>
+                    <p>사랑하는 사람들과 함께 따뜻한 마음을 담은 선물을 나누는 시간</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="card-number">03</div>
+                    <div class="card-icon">✨</div>
+                    <h3>특별한 순간</h3>
+                    <p>크리스마스의 마법 같은 분위기 속에서 소중한 추억을 만들어가세요</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 매직 갤러리 섹션 -->
+    <section class="magic" id="magic">
+        <div class="container-wide">
+            <div class="magic-header">
+                <span class="section-label">CHRISTMAS MAGIC</span>
+                <h2 class="section-title">
+                    <span class="highlight">놀라운</span> 크리스마스<br>
+                    순간들
+                </h2>
+            </div>
+            
+            <div class="magic-grid">
+                <div class="magic-card magic-card-large">
+                    <div class="magic-content">
+                        <div class="magic-emoji">🎅</div>
+                        <h3>산타클로스의 선물</h3>
+                        <p>전 세계 어린이들에게 희망을 전하는 산타의 여정</p>
+                        <button class="card-btn">자세히 보기 →</button>
+                    </div>
+                </div>
+                
+                <div class="magic-card">
+                    <div class="magic-content">
+                        <div class="magic-emoji">❄️</div>
+                        <h3>눈의 왕국</h3>
+                        <p>하얀 눈으로 뒤덮인 겨울 원더랜드</p>
+                    </div>
+                </div>
+                
+                <div class="magic-card">
+                    <div class="magic-content">
+                        <div class="magic-emoji">🔔</div>
+                        <h3>징글벨</h3>
+                        <p>크리스마스를 알리는 종소리</p>
+                    </div>
+                </div>
+                
+                <div class="magic-card magic-card-wide">
+                    <div class="magic-content">
+                        <div class="magic-emoji">⭐</div>
+                        <h3>별빛 가득한 밤</h3>
+                        <p>크리스마스 이브의 반짝이는 하늘과 따뜻한 빛</p>
+                        <button class="card-btn">경험하기 →</button>
+                    </div>
+                </div>
+                
+                <div class="magic-card">
+                    <div class="magic-content">
+                        <div class="magic-emoji">🕯️</div>
+                        <h3>촛불의 온기</h3>
+                        <p>따뜻한 빛으로 가득한 밤</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 선물 섹션 -->
+    <section class="gifts" id="gifts">
+        <div class="container">
+            <div class="gifts-header">
+                <span class="section-label">SPECIAL PRESENTS</span>
+                <h2 class="section-title">
+                    올해의<br>
+                    <span class="highlight">베스트 선물</span>
+                </h2>
+            </div>
+            
+            <div class="gifts-slider">
+                <div class="gift-item">
+                    <div class="gift-image">🎁</div>
+                    <div class="gift-info">
+                        <h3>프리미엄 선물 세트</h3>
+                        <p>특별한 사람을 위한 럭셔리 선물</p>
+                        <div class="gift-price">₩120,000</div>
+                        <button class="gift-btn">장바구니 담기</button>
+                    </div>
+                </div>
+                
+                <div class="gift-item">
+                    <div class="gift-image">🎨</div>
+                    <div class="gift-info">
+                        <h3>핸드메이드 아트</h3>
+                        <p>정성이 담긴 수제 크리스마스 아트</p>
+                        <div class="gift-price">₩85,000</div>
+                        <button class="gift-btn">장바구니 담기</button>
+                    </div>
+                </div>
+                
+                <div class="gift-item">
+                    <div class="gift-image">🎵</div>
+                    <div class="gift-info">
+                        <h3>크리스마스 캐롤 컬렉션</h3>
+                        <p>따뜻한 음악으로 채우는 연말</p>
+                        <div class="gift-price">₩45,000</div>
+                        <button class="gift-btn">장바구니 담기</button>
+                    </div>
+                </div>
+                
+                <div class="gift-item">
+                    <div class="gift-image">🍪</div>
+                    <div class="gift-info">
+                        <h3>진저브레드 하우스 키트</h3>
+                        <p>가족과 함께 만드는 크리스마스</p>
+                        <div class="gift-price">₩32,000</div>
+                        <button class="gift-btn">장바구니 담기</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 연락 섹션 -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-left">
+                    <span class="section-label">GET IN TOUCH</span>
+                    <h2 class="section-title">
+                        크리스마스<br>
+                        <span class="highlight">함께 하기</span>
+                    </h2>
+                    <p class="contact-text">
+                        특별한 크리스마스 이벤트나 파티를 계획하고 계신가요?<br>
+                        우리와 함께 잊지 못할 추억을 만들어보세요.
+                    </p>
+                    
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <span class="info-icon">📧</span>
+                            <span>christmas@magic.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📱</span>
+                            <span>+82 10-1234-5678</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <span>Seoul, South Korea</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">이름</label>
+                            <input type="text" id="name" name="name" placeholder="홍길동" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">이메일</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">메시지</label>
+                            <textarea id="message" name="message" rows="5" placeholder="크리스마스에 대한 당신의 이야기를 들려주세요..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>메시지 보내기</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M18 2L9 11M18 2L12 18L9 11M18 2L2 8L9 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">🎄 CHRISTMAS 2024</div>
+                    <p class="footer-tagline">
+                        Make every moment magical
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>메뉴</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#magic">Magic</a></li>
+                            <li><a href="#gifts">Gifts</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4>소셜 미디어</h4>
+                        <ul>
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">Facebook</a></li>
+                            <li><a href="#">Twitter</a></li>
+                            <li><a href="#">YouTube</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4>문의</h4>
+                        <ul>
+                            <li><a href="#">이메일</a></li>
+                            <li><a href="#">전화</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">지원</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Christmas Magic. All rights reserved.</p>
+                <p>May your days be merry and bright ✨</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
